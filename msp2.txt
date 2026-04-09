@@ -1,0 +1,5 @@
+MISSION: Erimeter Patrol Bravo | ID: MSP-002
+DATE/TIME: 2026-02-28 14:30 (UTC+7) | DURATION: 01:45
+ROUTE: Start->GateA->CornerNW->CornerNE->GateB->Start (Loop x2)
+SPEED: Cruise=2.0m/s | Hold=10s at each checkpoint | Alt/Depth=1.5m
+RULES: Geofence=ENABLED | Avoidance=ENABLED | Abort if wind>12m/s or current>1.0m/s

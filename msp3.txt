@@ -1,0 +1,5 @@
+MISSION: Emergency Supply Drop Charlie | ID: MSP-003
+DATE/TIME: 2026-02-28 18:00 (UTC+7) | DURATION: 00:50:00
+TARGET: DropZone(13.7450,100.5400) | Approach heading=090° | Drop height=15m
+PAYLOAD: MedKit x1 | Confirm release via sensor + photo proof
+FAILSAFE: If no lock within 60s -> Hold+Retry x3 -> ReturnHome | CONTACT: Ops+66-XX-XXX-XXXX

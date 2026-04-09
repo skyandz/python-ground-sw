@@ -1,0 +1,5 @@
+MISSION: River Survey Alpha | ID: MSP-001
+DATE/TIME: 2026-02-28 09:00 (UTC+7) | DURATION: 02:30
+WAYPOINTS: WP1(13.7563,100.5018) -> WP2(13.7580,100.5075) -> WP3(13.7541,100.5122)
+PAYLOAD: Camera=ON, Sonar=ON, DataLog=ON (1Hz)
+SAFETY: RTH on low-batt<20% or GPS loss>10s | COMMS: CH=7 | OP: Pattralada
